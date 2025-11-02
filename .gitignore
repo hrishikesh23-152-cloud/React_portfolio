@@ -1,0 +1,23 @@
+# dependencies
+node_modules/
+
+# build output
+dist/
+build/
+
+# local env files
+.env
+.env.local
+
+# caches
+.parcel-cache/
+.cache/
+
+# system files
+.DS_Store
+
+# misc
+*.zip
+*.pdf
+
+
